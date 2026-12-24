@@ -1,0 +1,5 @@
+
+python-telegram-bot[job-queue]>=21,<23
+openai>=1.60
+openpyxl>=3.1
+Pillow>=10
